@@ -29,9 +29,10 @@ Jika diinginkan situasi bahwa kuda tsb dapat:
 - Mengakhiri perjalanan di sebarang kotak (open tour);
 - Mengakhiri perjalanan pada attacking square (closed tour);
 
-Maka aplikasikan algoritma untuk menyelesaikan masalah di atas ke dalam sebuah program dengan menunjukkan rute perjalanan seperti gambar kanan bawah.
+Maka aplikasikan algoritma untuk menyelesaikan masalah di atas ke dalam sebuah program dengan menunjukkan rute perjalanan seperti gambar di bawah.
 
-[foto]
+<img width="264" height="544" alt="image" src="https://github.com/user-attachments/assets/ad1e534c-ffb1-413b-85f3-82e64249abfa" />
+
 
 cara menjalankan:
 ```
